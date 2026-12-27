@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/galaxy-header.svg" width="100%" alt="spruce world — a slowly turning spiral galaxy among twinkling stars" />
+  <img src="./assets/city-header.svg" width="100%" alt="Aarit Poddar — a wide spiral galaxy made of city lights" />
 </p>
 
 <p align="center">
@@ -33,5 +33,5 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/galaxy-footer.svg" width="100%" alt="throw off the bowlines. sail away from the safe harbor." />
+  <img src="./assets/city-footer.svg" width="100%" alt="city lights on the horizon — explore. dream. discover." />
 </p>
